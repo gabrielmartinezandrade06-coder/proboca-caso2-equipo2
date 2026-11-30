@@ -1,6 +1,6 @@
-# Llamada de Jade con proveedor de Brasil (27 nov 2026, 11:25)
+# Llamada de Jade con Nutriza (27 nov 2026, 11:25)
 
-> Fuente: audio de WhatsApp transcrito. **Falta anotar qué empresa es y el nombre del vendedor.** Pistas: 2 kg por bolsa y 6 bolsas por caja (12 kg), precio actual US$2.75, 30% de anticipo; en la lista de PROBOCA, Avivar cotizó en agosto US$2.75 con empaque "6 kg x 2".
+> Fuente: audio de WhatsApp transcrito. **La empresa es Nutriza** (Friato), planta SIF 3921 en Pires do Rio, Goiás, según el registro de proveedores de PROBOCA; está en la lista de SENASICA del 25 nov y fuera de Santa Catarina. Falta reconfirmar la planta para este pedido.
 
 ## Lo que dijo el proveedor
 
@@ -45,3 +45,9 @@
 > 7. **Validez** de la oferta.
 >
 > Los datos de la empresa para el alta te los mando en cuanto me los confirmen. Quedo atenta, ¡gracias!
+
+## Comparación con Bello (Nicole, 30 nov)
+
+- Bello (SIF 3772, Aparecida do Taboado, MS) mandó ficha técnica: media pechuga congelada a −18 °C, sin hueso ni piel, 2 bolsas de 7.5 kg (caja de 15 kg). **Sin precio, capacidad ni fecha.**
+- Contra Seara (US$2.95–2.99, septiembre), Nutriza sale US$0.20–0.24 más barata por kilo: unos US$5,400–6,480 por contenedor de 27 t. Comparación preliminar: la de Seara es vieja y la de Nutriza no está por escrito.
+- Postura: Nutriza para la prueba, cuando llegue su oferta por escrito, ficha y planta. A Bello pedirle precio.
